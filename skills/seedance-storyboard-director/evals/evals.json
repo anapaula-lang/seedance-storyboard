@@ -1,0 +1,23 @@
+{
+  "skill_name": "seedance-storyboard-director",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Con este guion aprobado de 40 segundos y una Asset Bible aprobada, dividilo en bloques Seedance y arma la shot list tecnica.",
+      "expected_output": "Should produce a Clip Map with clips <=15s, each with 8-9 ideal shots and <=10 max shots, no timecode gaps, technical storyboard table prompts using No./Illustration/Timecode/Shot/Action/Camera/Sound/Transition, files planned under outputs/<run-id>/03_storyboard/, and a prompt-pack handoff.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Necesito una grilla tipo storyboard para una escena de 15 segundos, pero compatible con Seedance.",
+      "expected_output": "Should use the technical table storyboard structure, prefer 8-9 rows for a 15s clip, and preserve Seedance constraints with shot count <=10 for the final handoff.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Estos assets ya estan aprobados. Haceme el storyboard one-shot para una pieza de 75 segundos.",
+      "expected_output": "Should segment into at least five <=15s clips, state initial/final continuity per clip, and provide per-clip technical storyboard table prompts/images placeholders with separated files.",
+      "files": []
+    }
+  ]
+}

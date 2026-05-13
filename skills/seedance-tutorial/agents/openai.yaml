@@ -1,0 +1,4 @@
+interface:
+  display_name: "Seed Dance Tutorial"
+  short_description: "Convierte screenshots y pasos en prompts Seedance de tutorial"
+  default_prompt: "Use $seedance-tutorial para transformar screenshots de plataformas y un paso a paso en prompts Seedance con cursor y captura de pantalla."

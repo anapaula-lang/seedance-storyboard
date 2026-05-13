@@ -1,0 +1,23 @@
+{
+  "skill_name": "seedance-prompt-pack-director",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Tengo CLIP-01 aprobado con storyboard, personaje, locacion y prop. Generame el prompt Seedance final y el reference mapping.",
+      "expected_output": "Should produce one YAML-style prompt with reference_handling as second field, full re-establishment of state, scene breakdown, four creative suggestions, reference pack, fal note, and planned files under outputs/<run-id>/04_seedance_prompts/.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Con estos tres bloques de storyboard aprobados, necesito un prompt por clip. No asumas memoria entre clips.",
+      "expected_output": "Should create independent prompts for each clip, re-declare characters/location/wardrobe/props each time, and keep timestamps gapless.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Preparame prompts y variables para fal reference-to-video, pero no ejecutes todavia. Tengo 12 imagenes de referencia.",
+      "expected_output": "Should prioritize references down to fal limits, suggest consolidation, show endpoint/variables, and require dry-run/confirmation before execution.",
+      "files": []
+    }
+  ]
+}

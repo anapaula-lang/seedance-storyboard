@@ -1,0 +1,4 @@
+interface:
+  display_name: "Seedance Prompt Pack Director"
+  short_description: "Genera prompts Seedance por clip aprobado"
+  default_prompt: "Use $seedance-prompt-pack-director para generar prompts Seedance escritos por cada clip del storyboard aprobado."

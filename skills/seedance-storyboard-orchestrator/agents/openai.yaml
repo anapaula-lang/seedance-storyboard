@@ -1,0 +1,4 @@
+interface:
+  display_name: "Seedance Storyboard Orchestrator"
+  short_description: "Orquesta guion, assets, storyboard y Seedance"
+  default_prompt: "Use $seedance-storyboard-orchestrator para transformar un brief en guion, assets, storyboard y prompts Seedance por clips de 15 segundos."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Seedance Storyboard Director"
+  short_description: "Crea storyboards tecnicos por clips de hasta 15s"
+  default_prompt: "Use $seedance-storyboard-director para dividir un guion y asset bible en bloques, shot lists y hojas tecnicas de storyboard."

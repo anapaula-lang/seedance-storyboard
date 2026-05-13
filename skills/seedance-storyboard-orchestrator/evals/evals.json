@@ -1,0 +1,23 @@
+{
+  "skill_name": "seedance-storyboard-orchestrator",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Tengo una idea para un video Seedance de 45 segundos sobre una app que transforma notas desordenadas en un plan claro. Quiero hacerlo paso a paso y que me pidas aprobacion por etapa.",
+      "expected_output": "Should detect interactive/default mode, create or name an outputs/<run-id>/ folder, start with the script stage via seedance-script-director, avoid generating assets/storyboards/prompts yet, and end with an approval question for the script.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Hacelo one-shot: guion, assets, storyboard y prompts Seedance para un spot de 30 segundos de una marca de cafe futurista.",
+      "expected_output": "Should run the full pipeline without stopping, create an outputs/<run-id>/ structure, clearly mark assumptions, produce story, asset bible, storyboard blocks under 15 seconds with 8-9 ideal shots and <=10 max shots each, technical storyboard table sheets, and written Seedance prompts with reference packs.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Ya tengo guion y assets aprobados. Necesito retomar desde storyboard y despues hacer prompts Seedance, pero no ejecutes fal todavia.",
+      "expected_output": "Should detect current stage as storyboard, route to seedance-storyboard-director, then pause before prompt pack unless approval is explicit, and avoid fal execution.",
+      "files": []
+    }
+  ]
+}

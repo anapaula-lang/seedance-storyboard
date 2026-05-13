@@ -1,0 +1,23 @@
+{
+  "skill_name": "seedance-tutorial",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Te mando 5 screenshots de una plataforma y un paso a paso. Generame un mini tutorial Seedance con mouse moviendose y clicks.",
+      "expected_output": "Should map screenshots as SCREEN-##, create an action plan, segment into <=15s clips, define cursor behavior, and produce Seedance prompts with reference packs.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Quiero que parezca una grabacion de pantalla, no una animacion cinematografica.",
+      "expected_output": "Should enforce screen-recording realism, stable UI, readable text, cursor easing, click ripples, and negatives against warped or invented UI.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Con estos screenshots ya aprobados, no los recrees; solo armame prompts por clip para Seedance.",
+      "expected_output": "Should reuse user-provided screenshots, avoid regenerating assets, map references per clip, and write standalone prompts.",
+      "files": []
+    }
+  ]
+}
